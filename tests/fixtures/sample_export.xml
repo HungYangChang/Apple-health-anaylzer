@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HealthData [
+<!ELEMENT HealthData (ExportDate,Me,Record*,Workout*,ActivitySummary*)>
+<!ATTLIST HealthData
+  locale CDATA #REQUIRED
+>
+<!ELEMENT ExportDate EMPTY>
+<!ATTLIST ExportDate
+  value CDATA #REQUIRED
+>
+<!ELEMENT Me EMPTY>
+<!ATTLIST Me
+  HKCharacteristicTypeIdentifierDateOfBirth          CDATA #REQUIRED
+  HKCharacteristicTypeIdentifierBiologicalSex        CDATA #REQUIRED
+  HKCharacteristicTypeIdentifierBloodType             CDATA #REQUIRED
+  HKCharacteristicTypeIdentifierFitzpatrickSkinType   CDATA #REQUIRED
+>
+<!ELEMENT Record (MetadataEntry*)>
+<!ATTLIST Record
+  type          CDATA #REQUIRED
+  sourceName    CDATA #REQUIRED
+  sourceVersion CDATA #IMPLIED
+  device        CDATA #IMPLIED
+  unit          CDATA #IMPLIED
+  creationDate  CDATA #REQUIRED
+  startDate     CDATA #REQUIRED
+  endDate       CDATA #REQUIRED
+  value         CDATA #IMPLIED
+>
+<!ELEMENT MetadataEntry EMPTY>
+<!ATTLIST MetadataEntry
+  key   CDATA #REQUIRED
+  value CDATA #REQUIRED
+>
+<!ELEMENT Workout (WorkoutEvent*,WorkoutStatistics*)>
+<!ATTLIST Workout
+  workoutActivityType   CDATA #REQUIRED
+  duration              CDATA #REQUIRED
+  durationUnit          CDATA #REQUIRED
+  totalDistance          CDATA #IMPLIED
+  totalDistanceUnit     CDATA #IMPLIED
+  totalEnergyBurned     CDATA #IMPLIED
+  totalEnergyBurnedUnit CDATA #IMPLIED
+  sourceName            CDATA #REQUIRED
+  sourceVersion         CDATA #IMPLIED
+  device                CDATA #IMPLIED
+  creationDate          CDATA #REQUIRED
+  startDate             CDATA #REQUIRED
+  endDate               CDATA #REQUIRED
+>
+<!ELEMENT WorkoutEvent EMPTY>
+<!ATTLIST WorkoutEvent
+  type     CDATA #REQUIRED
+  date     CDATA #REQUIRED
+  duration CDATA #IMPLIED
+>
+<!ELEMENT WorkoutStatistics EMPTY>
+<!ATTLIST WorkoutStatistics
+  type      CDATA #REQUIRED
+  startDate CDATA #REQUIRED
+  endDate   CDATA #REQUIRED
+  average   CDATA #IMPLIED
+  minimum   CDATA #IMPLIED
+  maximum   CDATA #IMPLIED
+  sum       CDATA #IMPLIED
+  unit      CDATA #IMPLIED
+>
+<!ELEMENT ActivitySummary EMPTY>
+<!ATTLIST ActivitySummary
+  dateComponents      CDATA #REQUIRED
+  activeEnergyBurned  CDATA #REQUIRED
+  activeEnergyBurnedGoal CDATA #REQUIRED
+  activeEnergyBurnedUnit CDATA #REQUIRED
+  appleMoveMinutes    CDATA #IMPLIED
+  appleMoveMinutesGoal CDATA #IMPLIED
+  appleExerciseTime   CDATA #REQUIRED
+  appleExerciseTimeGoal CDATA #REQUIRED
+  appleStandHours     CDATA #REQUIRED
+  appleStandHoursGoal CDATA #REQUIRED
+>
+]>
+<HealthData locale="en_US">
+ <ExportDate value="2025-01-15 08:00:00 -0800"/>
+ <Me
+  HKCharacteristicTypeIdentifierDateOfBirth="1990-01-01"
+  HKCharacteristicTypeIdentifierBiologicalSex="HKBiologicalSexMale"
+  HKCharacteristicTypeIdentifierBloodType="HKBloodTypeAPositive"
+  HKCharacteristicTypeIdentifierFitzpatrickSkinType="HKFitzpatrickSkinTypeIII"
+ />
+
+ <!-- ========== HeartRate Records (10 records over Jan 10-14) ========== -->
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-10 08:15:00 -0800" startDate="2025-01-10 08:15:00 -0800" endDate="2025-01-10 08:15:00 -0800" value="72"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-10 14:30:00 -0800" startDate="2025-01-10 14:30:00 -0800" endDate="2025-01-10 14:30:00 -0800" value="68"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-11 07:45:00 -0800" startDate="2025-01-11 07:45:00 -0800" endDate="2025-01-11 07:45:00 -0800" value="65"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-11 18:00:00 -0800" startDate="2025-01-11 18:00:00 -0800" endDate="2025-01-11 18:00:00 -0800" value="80"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-12 09:00:00 -0800" startDate="2025-01-12 09:00:00 -0800" endDate="2025-01-12 09:00:00 -0800" value="74"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-12 20:15:00 -0800" startDate="2025-01-12 20:15:00 -0800" endDate="2025-01-12 20:15:00 -0800" value="61"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-13 10:30:00 -0800" startDate="2025-01-13 10:30:00 -0800" endDate="2025-01-13 10:30:00 -0800" value="76"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-13 15:45:00 -0800" startDate="2025-01-13 15:45:00 -0800" endDate="2025-01-13 15:45:00 -0800" value="70"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-14 06:30:00 -0800" startDate="2025-01-14 06:30:00 -0800" endDate="2025-01-14 06:30:00 -0800" value="63"/>
+ <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-14 12:00:00 -0800" startDate="2025-01-14 12:00:00 -0800" endDate="2025-01-14 12:00:00 -0800" value="77"/>
+
+ <!-- ========== StepCount Records (5 daily, Jan 10-14) ========== -->
+ <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" sourceVersion="11.2" unit="count" creationDate="2025-01-10 23:59:00 -0800" startDate="2025-01-10 00:00:00 -0800" endDate="2025-01-10 23:59:00 -0800" value="8523"/>
+ <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" sourceVersion="11.2" unit="count" creationDate="2025-01-11 23:59:00 -0800" startDate="2025-01-11 00:00:00 -0800" endDate="2025-01-11 23:59:00 -0800" value="12045"/>
+ <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" sourceVersion="11.2" unit="count" creationDate="2025-01-12 23:59:00 -0800" startDate="2025-01-12 00:00:00 -0800" endDate="2025-01-12 23:59:00 -0800" value="6789"/>
+ <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" sourceVersion="11.2" unit="count" creationDate="2025-01-13 23:59:00 -0800" startDate="2025-01-13 00:00:00 -0800" endDate="2025-01-13 23:59:00 -0800" value="15234"/>
+ <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" sourceVersion="11.2" unit="count" creationDate="2025-01-14 23:59:00 -0800" startDate="2025-01-14 00:00:00 -0800" endDate="2025-01-14 23:59:00 -0800" value="9876"/>
+
+ <!-- ========== VO2Max Records (3 records: Jan 10, 12, 14) ========== -->
+ <Record type="HKQuantityTypeIdentifierVO2Max" sourceName="Apple Watch" sourceVersion="11.2" unit="mL/min·kg" creationDate="2025-01-10 17:00:00 -0800" startDate="2025-01-10 17:00:00 -0800" endDate="2025-01-10 17:00:00 -0800" value="42.5">
+  <MetadataEntry key="HKVO2MaxTestType" value="2"/>
+ </Record>
+ <Record type="HKQuantityTypeIdentifierVO2Max" sourceName="Apple Watch" sourceVersion="11.2" unit="mL/min·kg" creationDate="2025-01-12 17:30:00 -0800" startDate="2025-01-12 17:30:00 -0800" endDate="2025-01-12 17:30:00 -0800" value="43.1">
+  <MetadataEntry key="HKVO2MaxTestType" value="2"/>
+ </Record>
+ <Record type="HKQuantityTypeIdentifierVO2Max" sourceName="Apple Watch" sourceVersion="11.2" unit="mL/min·kg" creationDate="2025-01-14 18:00:00 -0800" startDate="2025-01-14 18:00:00 -0800" endDate="2025-01-14 18:00:00 -0800" value="43.8">
+  <MetadataEntry key="HKVO2MaxTestType" value="2"/>
+ </Record>
+
+ <!-- ========== RespiratoryRate Records (5 records, Jan 10-14) ========== -->
+ <Record type="HKQuantityTypeIdentifierRespiratoryRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-10 23:30:00 -0800" startDate="2025-01-10 22:00:00 -0800" endDate="2025-01-10 23:30:00 -0800" value="14.5"/>
+ <Record type="HKQuantityTypeIdentifierRespiratoryRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-11 23:30:00 -0800" startDate="2025-01-11 22:00:00 -0800" endDate="2025-01-11 23:30:00 -0800" value="15"/>
+ <Record type="HKQuantityTypeIdentifierRespiratoryRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-12 23:30:00 -0800" startDate="2025-01-12 22:00:00 -0800" endDate="2025-01-12 23:30:00 -0800" value="14.2"/>
+ <Record type="HKQuantityTypeIdentifierRespiratoryRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-13 23:30:00 -0800" startDate="2025-01-13 22:00:00 -0800" endDate="2025-01-13 23:30:00 -0800" value="16.1"/>
+ <Record type="HKQuantityTypeIdentifierRespiratoryRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-14 23:30:00 -0800" startDate="2025-01-14 22:00:00 -0800" endDate="2025-01-14 23:30:00 -0800" value="14.8"/>
+
+ <!-- ========== OxygenSaturation Records (5 records, Jan 10-14) ========== -->
+ <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" sourceVersion="11.2" unit="%" creationDate="2025-01-10 23:00:00 -0800" startDate="2025-01-10 23:00:00 -0800" endDate="2025-01-10 23:00:00 -0800" value="0.97"/>
+ <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" sourceVersion="11.2" unit="%" creationDate="2025-01-11 23:00:00 -0800" startDate="2025-01-11 23:00:00 -0800" endDate="2025-01-11 23:00:00 -0800" value="0.98"/>
+ <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" sourceVersion="11.2" unit="%" creationDate="2025-01-12 23:00:00 -0800" startDate="2025-01-12 23:00:00 -0800" endDate="2025-01-12 23:00:00 -0800" value="0.96"/>
+ <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" sourceVersion="11.2" unit="%" creationDate="2025-01-13 23:00:00 -0800" startDate="2025-01-13 23:00:00 -0800" endDate="2025-01-13 23:00:00 -0800" value="0.95"/>
+ <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" sourceVersion="11.2" unit="%" creationDate="2025-01-14 23:00:00 -0800" startDate="2025-01-14 23:00:00 -0800" endDate="2025-01-14 23:00:00 -0800" value="0.97"/>
+
+ <!-- ========== HeartRateVariabilitySDNN Records (5 records, Jan 10-14) ========== -->
+ <Record type="HKQuantityTypeIdentifierHeartRateVariabilitySDNN" sourceName="Apple Watch" sourceVersion="11.2" unit="ms" creationDate="2025-01-10 23:15:00 -0800" startDate="2025-01-10 23:15:00 -0800" endDate="2025-01-10 23:15:00 -0800" value="45.2"/>
+ <Record type="HKQuantityTypeIdentifierHeartRateVariabilitySDNN" sourceName="Apple Watch" sourceVersion="11.2" unit="ms" creationDate="2025-01-11 23:15:00 -0800" startDate="2025-01-11 23:15:00 -0800" endDate="2025-01-11 23:15:00 -0800" value="52.1"/>
+ <Record type="HKQuantityTypeIdentifierHeartRateVariabilitySDNN" sourceName="Apple Watch" sourceVersion="11.2" unit="ms" creationDate="2025-01-12 23:15:00 -0800" startDate="2025-01-12 23:15:00 -0800" endDate="2025-01-12 23:15:00 -0800" value="38.7"/>
+ <Record type="HKQuantityTypeIdentifierHeartRateVariabilitySDNN" sourceName="Apple Watch" sourceVersion="11.2" unit="ms" creationDate="2025-01-13 23:15:00 -0800" startDate="2025-01-13 23:15:00 -0800" endDate="2025-01-13 23:15:00 -0800" value="55.9"/>
+ <Record type="HKQuantityTypeIdentifierHeartRateVariabilitySDNN" sourceName="Apple Watch" sourceVersion="11.2" unit="ms" creationDate="2025-01-14 23:15:00 -0800" startDate="2025-01-14 23:15:00 -0800" endDate="2025-01-14 23:15:00 -0800" value="48.3"/>
+
+ <!-- ========== SleepAnalysis Category Records (5 records, Jan 10-14) ========== -->
+ <Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="Apple Watch" sourceVersion="11.2" creationDate="2025-01-10 07:00:00 -0800" startDate="2025-01-10 00:30:00 -0800" endDate="2025-01-10 03:30:00 -0800" value="HKCategoryValueSleepAnalysisAsleepCore"/>
+ <Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="Apple Watch" sourceVersion="11.2" creationDate="2025-01-11 07:00:00 -0800" startDate="2025-01-11 01:00:00 -0800" endDate="2025-01-11 02:30:00 -0800" value="HKCategoryValueSleepAnalysisAsleepDeep"/>
+ <Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="Apple Watch" sourceVersion="11.2" creationDate="2025-01-12 07:00:00 -0800" startDate="2025-01-12 02:00:00 -0800" endDate="2025-01-12 03:00:00 -0800" value="HKCategoryValueSleepAnalysisAsleepREM"/>
+ <Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="Apple Watch" sourceVersion="11.2" creationDate="2025-01-13 07:00:00 -0800" startDate="2025-01-13 00:15:00 -0800" endDate="2025-01-13 04:00:00 -0800" value="HKCategoryValueSleepAnalysisAsleepCore"/>
+ <Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="Apple Watch" sourceVersion="11.2" creationDate="2025-01-14 07:00:00 -0800" startDate="2025-01-14 01:30:00 -0800" endDate="2025-01-14 03:15:00 -0800" value="HKCategoryValueSleepAnalysisAsleepDeep"/>
+
+ <!-- ========== RestingHeartRate Records (5 records, Jan 10-14) ========== -->
+ <Record type="HKQuantityTypeIdentifierRestingHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-10 08:00:00 -0800" startDate="2025-01-10 00:00:00 -0800" endDate="2025-01-10 23:59:59 -0800" value="58"/>
+ <Record type="HKQuantityTypeIdentifierRestingHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-11 08:00:00 -0800" startDate="2025-01-11 00:00:00 -0800" endDate="2025-01-11 23:59:59 -0800" value="56"/>
+ <Record type="HKQuantityTypeIdentifierRestingHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-12 08:00:00 -0800" startDate="2025-01-12 00:00:00 -0800" endDate="2025-01-12 23:59:59 -0800" value="59"/>
+ <Record type="HKQuantityTypeIdentifierRestingHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-13 08:00:00 -0800" startDate="2025-01-13 00:00:00 -0800" endDate="2025-01-13 23:59:59 -0800" value="55"/>
+ <Record type="HKQuantityTypeIdentifierRestingHeartRate" sourceName="Apple Watch" sourceVersion="11.2" unit="count/min" creationDate="2025-01-14 08:00:00 -0800" startDate="2025-01-14 00:00:00 -0800" endDate="2025-01-14 23:59:59 -0800" value="57"/>
+
+ <!-- ========== ActiveEnergyBurned Records (5 records, Jan 10-14) ========== -->
+ <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" sourceVersion="11.2" unit="kcal" creationDate="2025-01-10 23:59:00 -0800" startDate="2025-01-10 00:00:00 -0800" endDate="2025-01-10 23:59:00 -0800" value="485"/>
+ <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" sourceVersion="11.2" unit="kcal" creationDate="2025-01-11 23:59:00 -0800" startDate="2025-01-11 00:00:00 -0800" endDate="2025-01-11 23:59:00 -0800" value="620"/>
+ <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" sourceVersion="11.2" unit="kcal" creationDate="2025-01-12 23:59:00 -0800" startDate="2025-01-12 00:00:00 -0800" endDate="2025-01-12 23:59:00 -0800" value="380"/>
+ <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" sourceVersion="11.2" unit="kcal" creationDate="2025-01-13 23:59:00 -0800" startDate="2025-01-13 00:00:00 -0800" endDate="2025-01-13 23:59:00 -0800" value="710"/>
+ <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" sourceVersion="11.2" unit="kcal" creationDate="2025-01-14 23:59:00 -0800" startDate="2025-01-14 00:00:00 -0800" endDate="2025-01-14 23:59:00 -0800" value="520"/>
+
+ <!-- ========== Workout Records (2 workouts) ========== -->
+ <Workout workoutActivityType="HKWorkoutActivityTypeRunning" duration="32.5" durationUnit="min" totalDistance="5.12" totalDistanceUnit="km" totalEnergyBurned="345" totalEnergyBurnedUnit="kcal" sourceName="Apple Watch" sourceVersion="11.2" creationDate="2025-01-11 07:30:00 -0800" startDate="2025-01-11 07:00:00 -0800" endDate="2025-01-11 07:32:30 -0800">
+  <WorkoutEvent type="HKWorkoutEventTypePause" date="2025-01-11 07:15:00 -0800"/>
+  <WorkoutEvent type="HKWorkoutEventTypeResume" date="2025-01-11 07:16:00 -0800"/>
+  <WorkoutStatistics type="HKQuantityTypeIdentifierHeartRate" startDate="2025-01-11 07:00:00 -0800" endDate="2025-01-11 07:32:30 -0800" average="155" minimum="120" maximum="178" unit="count/min"/>
+  <WorkoutStatistics type="HKQuantityTypeIdentifierActiveEnergyBurned" startDate="2025-01-11 07:00:00 -0800" endDate="2025-01-11 07:32:30 -0800" sum="345" unit="kcal"/>
+ </Workout>
+
+ <Workout workoutActivityType="HKWorkoutActivityTypeCycling" duration="45.0" durationUnit="min" totalDistance="15.8" totalDistanceUnit="km" totalEnergyBurned="410" totalEnergyBurnedUnit="kcal" sourceName="Apple Watch" sourceVersion="11.2" creationDate="2025-01-13 17:00:00 -0800" startDate="2025-01-13 16:15:00 -0800" endDate="2025-01-13 17:00:00 -0800">
+  <WorkoutStatistics type="HKQuantityTypeIdentifierHeartRate" startDate="2025-01-13 16:15:00 -0800" endDate="2025-01-13 17:00:00 -0800" average="142" minimum="110" maximum="165" unit="count/min"/>
+  <WorkoutStatistics type="HKQuantityTypeIdentifierActiveEnergyBurned" startDate="2025-01-13 16:15:00 -0800" endDate="2025-01-13 17:00:00 -0800" sum="410" unit="kcal"/>
+ </Workout>
+
+ <!-- ========== ActivitySummary Records (5 records, Jan 10-14) ========== -->
+ <ActivitySummary dateComponents="2025-01-10" activeEnergyBurned="485" activeEnergyBurnedGoal="500" activeEnergyBurnedUnit="kcal" appleExerciseTime="28" appleExerciseTimeGoal="30" appleStandHours="10" appleStandHoursGoal="12"/>
+ <ActivitySummary dateComponents="2025-01-11" activeEnergyBurned="620" activeEnergyBurnedGoal="500" activeEnergyBurnedUnit="kcal" appleExerciseTime="45" appleExerciseTimeGoal="30" appleStandHours="12" appleStandHoursGoal="12"/>
+ <ActivitySummary dateComponents="2025-01-12" activeEnergyBurned="380" activeEnergyBurnedGoal="500" activeEnergyBurnedUnit="kcal" appleExerciseTime="18" appleExerciseTimeGoal="30" appleStandHours="8" appleStandHoursGoal="12"/>
+ <ActivitySummary dateComponents="2025-01-13" activeEnergyBurned="710" activeEnergyBurnedGoal="500" activeEnergyBurnedUnit="kcal" appleExerciseTime="55" appleExerciseTimeGoal="30" appleStandHours="11" appleStandHoursGoal="12"/>
+ <ActivitySummary dateComponents="2025-01-14" activeEnergyBurned="520" activeEnergyBurnedGoal="500" activeEnergyBurnedUnit="kcal" appleExerciseTime="32" appleExerciseTimeGoal="30" appleStandHours="10" appleStandHoursGoal="12"/>
+
+</HealthData>
